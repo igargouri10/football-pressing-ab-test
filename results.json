@@ -1,0 +1,54 @@
+{
+  "n_A": 380,
+  "n_B": 380,
+  "median_ppda": 15.21,
+  "mde_xg": 0.135,
+  "mde_pct_of_B": 10.4,
+  "primary": {
+    "mean_A": 1.078,
+    "mean_B": 1.29,
+    "diff": -0.212,
+    "lift_pct": -16.4,
+    "ci95": [
+      -0.305,
+      -0.119
+    ],
+    "boot_ci95": [
+      -0.303,
+      -0.118
+    ],
+    "t": -4.46,
+    "p": 9.3e-06,
+    "cohens_d": -0.32
+  },
+  "win_rate": {
+    "A": 0.368,
+    "B": 0.35,
+    "chi2": 0.21,
+    "p": 0.65
+  },
+  "balance": {
+    "team_quality_A": 0.097,
+    "team_quality_B": -0.097,
+    "opp_quality_A": -0.046,
+    "opp_quality_B": 0.046,
+    "home_share_A": 0.505,
+    "home_share_B": 0.495
+  },
+  "adjusted_team_opp_home": {
+    "diff": -0.11,
+    "ci95": [
+      -0.2,
+      -0.021
+    ],
+    "p": 0.016
+  },
+  "within_team": {
+    "diff": -0.063,
+    "ci95": [
+      -0.149,
+      0.024
+    ],
+    "p": 0.16
+  }
+}
